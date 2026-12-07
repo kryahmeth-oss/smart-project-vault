@@ -1,0 +1,59 @@
+{
+ "globals": {
+  "dependency_regex": "(^|\\\\)(node_modules|\\.venv|venv|site-packages|__pycache__|\\.pytest_cache|\\.mypy_cache)(\\\\|$)",
+  "git_regex": "(^|\\\\)\\.git(\\\\|$)",
+  "temp_regex": "(^|\\\\)(\\.tmp|tmp[\\w-]*|temp|\\.wrangler|pdf-edge-profile|\\.cache|ui_instance[\\w-]*)(\\\\|$)",
+  "temp_ext": [
+   ".tmp",
+   ".log"
+  ],
+  "big_git_limit_bytes": 104857600,
+  "order": [
+   "Proje kuralları (son eşleşen kazanır)",
+   "Bağımlılıklar her profilde hariç",
+   "A: .git ve geçici hariç",
+   "B: .git > sınır ise hariç (include_git ayarı)",
+   "Koruma kuralları (bağımlılık hariç her şeyin üstünde)"
+  ]
+ },
+ "constants": {
+  "MB": 1048576,
+  "TEXT": [
+   "",
+   ".bat",
+   ".cfg",
+   ".cjs",
+   ".cmd",
+   ".css",
+   ".csv",
+   ".env.example",
+   ".gitignore",
+   ".htm",
+   ".html",
+   ".ini",
+   ".js",
+   ".json",
+   ".jsonc",
+   ".jsx",
+   ".lock",
+   ".md",
+   ".mjs",
+   ".ndjson",
+   ".ps1",
+   ".py",
+   ".sh",
+   ".spec",
+   ".sql",
+   ".svg",
+   ".toml",
+   ".ts",
+   ".tsx",
+   ".txt",
+   ".vbs",
+   ".xml",
+   ".yaml",
+   ".yml"
+  ]
+ },
+ "projects": {}
+}

@@ -1,0 +1,21 @@
+.venv/
+restic/
+dist/
+__pycache__/
+*.py[cod]
+
+# user data and secrets must never be committed
+*.sqlite3
+*.sqlite3-*
+*.db
+*.dpapi
+*.log
+.env
+.env.*
+*.pem
+*.key
+.project_vault/
+profiles_local.json
+limits.json
+yerel_veri/
+manifest_*.json

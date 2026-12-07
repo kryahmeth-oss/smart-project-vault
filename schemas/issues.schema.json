@@ -1,0 +1,67 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "SPV issues.json",
+ "type": "object",
+ "required": [
+  "schema",
+  "project_id",
+  "issues"
+ ],
+ "properties": {
+  "schema": {
+   "type": "string",
+   "pattern": "^spv\\.[a-z_]+/1\\.\\d+$"
+  },
+  "project_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "updated": {
+   "type": "string"
+  },
+  "issues": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "issue_id",
+     "title",
+     "severity",
+     "status"
+    ],
+    "properties": {
+     "issue_id": {
+      "type": "string"
+     },
+     "title": {
+      "type": "string"
+     },
+     "severity": {
+      "enum": [
+       "critical",
+       "high",
+       "medium",
+       "low"
+      ]
+     },
+     "status": {
+      "enum": [
+       "open",
+       "resolved",
+       "closed",
+       "wontfix"
+      ]
+     },
+     "related_tasks": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "SPV progress.json",
+ "type": "object",
+ "required": [
+  "schema",
+  "project_id",
+  "computed"
+ ],
+ "properties": {
+  "schema": {
+   "type": "string",
+   "pattern": "^spv\\.[a-z_]+/1\\.\\d+$"
+  },
+  "project_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "updated": {
+   "type": "string"
+  },
+  "computed": {
+   "type": "object",
+   "required": [
+    "known"
+   ],
+   "properties": {
+    "known": {
+     "type": "boolean"
+    },
+    "dev": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "verified": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "readiness": {
+     "type": [
+      "number",
+      "null"
+     ]
+    }
+   }
+  },
+  "status": {
+   "enum": [
+    "planning",
+    "active",
+    "to_continue",
+    "waiting_quota",
+    "waiting_approval",
+    "testing",
+    "critical",
+    "on_hold",
+    "done",
+    "archived",
+    null
+   ]
+  },
+  "manual": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "current_version": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "next_task": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "last_session": {
+   "type": [
+    "object",
+    "null"
+   ]
+  }
+ }
+}

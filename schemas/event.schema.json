@@ -1,0 +1,70 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "SPV history.jsonl satırı",
+ "type": "object",
+ "required": [
+  "schema",
+  "event_id",
+  "project_id",
+  "time",
+  "type",
+  "agent",
+  "data"
+ ],
+ "properties": {
+  "schema": {
+   "type": "string",
+   "pattern": "^spv\\.[a-z_]+/1\\.\\d+$"
+  },
+  "event_id": {
+   "type": "string",
+   "pattern": "^ev-[0-9a-f]{20}$"
+  },
+  "project_id": {
+   "type": "string"
+  },
+  "time": {
+   "type": "string"
+  },
+  "type": {
+   "enum": [
+    "project_init",
+    "session_start",
+    "checkpoint",
+    "session_end",
+    "task_add",
+    "task_update",
+    "task_status",
+    "test_result",
+    "user_verification",
+    "issue_open",
+    "issue_update",
+    "decision",
+    "failed_attempt",
+    "files_changed",
+    "note",
+    "version_mark",
+    "scope_change",
+    "status_change"
+   ]
+  },
+  "agent": {
+   "type": "string"
+  },
+  "session_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "task_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "data": {
+   "type": "object"
+  }
+ }
+}

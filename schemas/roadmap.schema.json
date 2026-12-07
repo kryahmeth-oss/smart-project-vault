@@ -1,0 +1,89 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "SPV roadmap.json",
+ "type": "object",
+ "required": [
+  "schema",
+  "project_id",
+  "tasks"
+ ],
+ "properties": {
+  "schema": {
+   "type": "string",
+   "pattern": "^spv\\.[a-z_]+/1\\.\\d+$"
+  },
+  "project_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "updated": {
+   "type": "string"
+  },
+  "tasks": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "task_id",
+     "title",
+     "weight",
+     "status"
+    ],
+    "properties": {
+     "task_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "title": {
+      "type": "string"
+     },
+     "weight": {
+      "type": "number",
+      "minimum": 0
+     },
+     "phase": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "acceptance": {
+      "type": "string"
+     },
+     "gate": {
+      "type": "boolean"
+     },
+     "status": {
+      "enum": [
+       "planned",
+       "in_progress",
+       "implemented",
+       "verified",
+       "blocked",
+       "failed",
+       "reopened",
+       "cancelled"
+      ]
+     },
+     "claimed_verified": {
+      "type": "boolean"
+     },
+     "evidence": {
+      "type": "array"
+     },
+     "reopened_at": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "scope_changes": {
+   "type": "array"
+  }
+ }
+}

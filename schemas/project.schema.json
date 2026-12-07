@@ -1,0 +1,60 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "SPV project.json",
+ "type": "object",
+ "required": [
+  "schema",
+  "project_id",
+  "name",
+  "created"
+ ],
+ "properties": {
+  "schema": {
+   "type": "string",
+   "pattern": "^spv\\.[a-z_]+/1\\.\\d+$"
+  },
+  "project_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "updated": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string",
+   "minLength": 1
+  },
+  "created": {
+   "type": "string"
+  },
+  "description": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "goals": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "why_started": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "root": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "source_agent": {
+   "type": "string"
+  }
+ }
+}
